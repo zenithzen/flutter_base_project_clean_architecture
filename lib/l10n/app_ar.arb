@@ -1,0 +1,11 @@
+{
+  "@@locale": "ar",
+  "appName": "مشروع فلاتر الأساسي",
+  "login": "تسجيل الدخول",
+  "welcome": "مرحبا",
+  "changeLanguage":"تغيير اللغة",
+  "changeTheme":"تغيير الموضوع",
+  "goToDetails":"انتقل إلى التفاصيل",
+  "signIn":"تسجيل الدخول",
+  "signOut":"تسجيل الخروج"
+}

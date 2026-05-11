@@ -1,0 +1,11 @@
+{
+  "@@locale": "en",
+  "appName": "Flutter Base Project",
+  "login": "Login",
+  "welcome": "Welcome",
+  "changeLanguage":"Change Language",
+  "changeTheme":"Change Theme",
+  "goToDetails":"Go to Details",
+  "signIn":"Sign In",
+  "signOut":"Sign Out"
+}
