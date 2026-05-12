@@ -7,5 +7,21 @@
   "changeTheme":"Change Theme",
   "goToDetails":"Go to Details",
   "signIn":"Sign In",
-  "signOut":"Sign Out"
+  "signOut":"Sign Out",
+  "navHome": "Home",
+  "navSettings": "Settings",
+  "registerTitle": "Create account",
+  "emailLabel": "Email",
+  "passwordLabel": "Password",
+  "confirmPasswordLabel": "Confirm password",
+  "createAccount": "Create account",
+  "linkNeedAccount": "Need an account? Register",
+  "linkHaveAccount": "Already have an account? Sign in",
+  "errorAccountExists": "An account is already registered on this device.",
+  "errorWrongCredentials": "Email or password is incorrect.",
+  "errorNoAccount": "No account found. Please register first.",
+  "errorInvalidEmail": "Enter a valid email address.",
+  "errorPasswordMismatch": "Passwords do not match.",
+  "errorPasswordTooShort": "Password must be at least 8 characters.",
+  "errorFieldRequired": "This field is required."
 }

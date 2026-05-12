@@ -31,4 +31,53 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get signOut => 'Sign Out';
+
+  @override
+  String get navHome => 'Home';
+
+  @override
+  String get navSettings => 'Settings';
+
+  @override
+  String get registerTitle => 'Create account';
+
+  @override
+  String get emailLabel => 'Email';
+
+  @override
+  String get passwordLabel => 'Password';
+
+  @override
+  String get confirmPasswordLabel => 'Confirm password';
+
+  @override
+  String get createAccount => 'Create account';
+
+  @override
+  String get linkNeedAccount => 'Need an account? Register';
+
+  @override
+  String get linkHaveAccount => 'Already have an account? Sign in';
+
+  @override
+  String get errorAccountExists =>
+      'An account is already registered on this device.';
+
+  @override
+  String get errorWrongCredentials => 'Email or password is incorrect.';
+
+  @override
+  String get errorNoAccount => 'No account found. Please register first.';
+
+  @override
+  String get errorInvalidEmail => 'Enter a valid email address.';
+
+  @override
+  String get errorPasswordMismatch => 'Passwords do not match.';
+
+  @override
+  String get errorPasswordTooShort => 'Password must be at least 8 characters.';
+
+  @override
+  String get errorFieldRequired => 'This field is required.';
 }

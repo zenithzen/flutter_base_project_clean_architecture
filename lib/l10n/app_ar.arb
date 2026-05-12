@@ -7,5 +7,21 @@
   "changeTheme":"تغيير الموضوع",
   "goToDetails":"انتقل إلى التفاصيل",
   "signIn":"تسجيل الدخول",
-  "signOut":"تسجيل الخروج"
+  "signOut":"تسجيل الخروج",
+  "navHome": "الرئيسية",
+  "navSettings": "الإعدادات",
+  "registerTitle": "إنشاء حساب",
+  "emailLabel": "البريد الإلكتروني",
+  "passwordLabel": "كلمة المرور",
+  "confirmPasswordLabel": "تأكيد كلمة المرور",
+  "createAccount": "إنشاء حساب",
+  "linkNeedAccount": "ليس لديك حساب؟ سجّل",
+  "linkHaveAccount": "لديك حساب بالفعل؟ سجّل الدخول",
+  "errorAccountExists": "يوجد حساب مسجّل مسبقاً على هذا الجهاز.",
+  "errorWrongCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة.",
+  "errorNoAccount": "لا يوجد حساب. يرجى التسجيل أولاً.",
+  "errorInvalidEmail": "أدخل بريداً إلكترونياً صالحاً.",
+  "errorPasswordMismatch": "كلمتا المرور غير متطابقتين.",
+  "errorPasswordTooShort": "يجب أن تكون كلمة المرور 8 أحرف على الأقل.",
+  "errorFieldRequired": "هذا الحقل مطلوب."
 }
